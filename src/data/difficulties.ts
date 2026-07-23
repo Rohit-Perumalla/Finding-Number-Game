@@ -1,0 +1,48 @@
+import { DifficultyConfig } from '../types';
+
+export const DIFFICULTY_CONFIGS: Record<string, DifficultyConfig> = {
+  easy: {
+    id: 'easy',
+    name: '🟢 Easy',
+    min: 1,
+    max: 50,
+    maxAttempts: 10,
+    color: 'from-emerald-500 to-teal-400',
+    badgeBg: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
+    icon: '🟢',
+    description: 'Perfect for beginners & casual warmups. Range: 1–50.',
+  },
+  medium: {
+    id: 'medium',
+    name: '🟡 Medium',
+    min: 1,
+    max: 100,
+    maxAttempts: 7,
+    color: 'from-amber-500 to-yellow-400',
+    badgeBg: 'bg-amber-500/20 text-amber-400 border-amber-500/30',
+    icon: '🟡',
+    description: 'Balanced challenge for sharp mind. Range: 1–100.',
+  },
+  hard: {
+    id: 'hard',
+    name: '🔴 Hard',
+    min: 1,
+    max: 500,
+    maxAttempts: 5,
+    color: 'from-rose-500 to-red-400',
+    badgeBg: 'bg-rose-500/20 text-rose-400 border-rose-500/30',
+    icon: '🔴',
+    description: 'High stakes precision challenge! Range: 1–500.',
+  },
+  custom: {
+    id: 'custom',
+    name: '⚡ Custom',
+    min: 1,
+    max: 1000,
+    maxAttempts: 8,
+    color: 'from-cyan-500 to-purple-500',
+    badgeBg: 'bg-cyan-500/20 text-cyan-400 border-cyan-500/30',
+    icon: '⚡',
+    description: 'Configure your own custom secret range and limits!',
+  },
+};

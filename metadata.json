@@ -1,0 +1,6 @@
+{
+  "name": "Number Guessing Game",
+  "description": "A modern, interactive number guessing game with neon dark gaming aesthetics, sound effects, floating particles, visual binary search hint visualizer, and leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
